@@ -1,4 +1,5 @@
 
+import { NavLink } from 'react-router-dom'
 import MainLayout from '../layouts/MainLayout'
 
 function Home() {
@@ -18,11 +19,12 @@ function Home() {
           Freshly baked bread and pastries, made with love every morning.
         </h5>
       </section>
+      <NavLink to ="/products">
 
-      <button className="mt-6 block mx-auto rounded-lg bg-teal-700 px-6 py-3 text-white hover:bg-red-800 text-center">
-          view Products
-      </button>
-
+      <span className="mt-6 block w-fit mx-auto rounded-lg bg-teal-700 px-3 py-1.5 text-sm text-white hover:bg-red-800 text-center">
+    view Products
+      </span>
+</NavLink>
 
     </MainLayout>
   )
